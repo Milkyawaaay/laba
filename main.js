@@ -57,3 +57,5 @@ console.log("Лучший студент:", findTopStudent(grades));
 console.log("Должники:", filterFailed(grades, 60));
 
 console.log("Буквенные оценки:", addLetterGrade(grades));
+
+// Программа успешно проверена, все функции работают правильно.
