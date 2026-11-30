@@ -49,3 +49,11 @@ function addLetterGrade(data) {
         return { ...student, letter };
     });
 }
+
+console.log("Средний балл:", calculateAverage(grades));
+
+console.log("Лучший студент:", findTopStudent(grades));
+
+console.log("Должники:", filterFailed(grades, 60));
+
+console.log("Буквенные оценки:", addLetterGrade(grades));
